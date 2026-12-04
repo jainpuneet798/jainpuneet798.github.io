@@ -115,6 +115,15 @@ Animate Trailer</description>
     </item>
     
     <item>
+      <title>Adaptive Eye-Gaze Controlled Virtual Keyboard for students with sensorimotor disabilities</title>
+      <link>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</link>
+      <pubDate>Tue, 05 Nov 2019 19:41:01 +0530</pubDate>
+      
+      <guid>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</guid>
+      <description>The common input modalities used by people for interacting with a computer are limited to a mouse or a physical keyboard - mostly operated using hands. However, these devices seem futile when the users are motor-impaired or have constrained body movements. The following project is a virtual keyboard that is operated through eye-gaze rather than hands. The keyboard has a modified QWERTY layout and is integrated with a customized machine learning algorithm to dynamically adapt dwell time of the keys.</description>
+    </item>
+    
+    <item>
       <title>AutonomX</title>
       <link>https://jainpuneet798.github.io/portfolio/autonomx/</link>
       <pubDate>Sat, 05 Nov 2016 19:59:22 +0530</pubDate>
@@ -141,15 +150,6 @@ Umwelten is an interactive installation that initiates a collaboration between a
       
       <guid>https://jainpuneet798.github.io/portfolio/ethnographic-study-people-with-visual-impairment/</guid>
       <description>This is my ethnographic study with people who are visually impaired. Before begining the text, I want to confess that I am using the word ethnography in a loose sense here. While my timely visits to National Association for the Blind (NAB), Bangalore and Captain Chand Lal school (a school for children with visual impairment) in Delhi, making notes on their daily activities, conversations with their trainers, studying the tools used by them (e.</description>
-    </item>
-    
-    <item>
-      <title>Adaptive Gaze Controlled Virtual Keyboard for people with sensorimotor disabilities</title>
-      <link>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</link>
-      <pubDate>Sat, 05 Nov 2016 19:41:01 +0530</pubDate>
-      
-      <guid>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</guid>
-      <description>The common input modalities used by people for interacting with a computer are limited to a mouse or a physical keyboard - mostly operated using hands. However, these devices seem futile when the users are motor-impaired or have constrained body movements. The following project is a virtual keyboard that is operated through eye-gaze rather than hands. The keyboard has a modified QWERTY layout and is integrated with a customized machine learning algorithm to dynamically adapt dwell time of the keys.</description>
     </item>
     
     <item>
