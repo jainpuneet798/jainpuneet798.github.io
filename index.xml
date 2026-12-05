@@ -47,6 +47,15 @@ Eric and his paintings Eric is a painter in his mid 50’s who has muscular dyst
     </item>
     
     <item>
+      <title>Adaptive Eye-Gaze Controlled Virtual Keyboard for students with sensorimotor disabilities</title>
+      <link>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</link>
+      <pubDate>Sun, 05 Nov 2023 19:41:01 +0530</pubDate>
+      
+      <guid>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</guid>
+      <description>The common input modalities used by people for interacting with a computer are limited to a mouse or a physical keyboard - mostly operated using hands. However, these devices seem futile when the users are motor-impaired or have constrained body movements. The following project is a virtual keyboard that is operated through eye-gaze rather than hands. The keyboard has a modified QWERTY layout and is integrated with a customized machine learning algorithm to dynamically adapt dwell time of the keys.</description>
+    </item>
+    
+    <item>
       <title>Dwell Time (VR/AR)</title>
       <link>https://jainpuneet798.github.io/portfolio/dwelltime/</link>
       <pubDate>Wed, 01 Nov 2023 19:41:01 +0530</pubDate>
@@ -55,16 +64,6 @@ Eric and his paintings Eric is a painter in his mid 50’s who has muscular dyst
       <description>Drawing on my close interventions with people with disabilities as a non-disabled Human-Computer Interaction researcher, building assistive technologies with (and for) disabled people, this work is a VR/AR experience of a self-reflection (a scrapbook) on my morphing artistic and scientific practice. [photo credits: Agustina Isidori, in picture: Lynn Hughes]
 [photo credits: Agustina Isidori, in picture: Rochana Fardon]
 In the field of Human-Computer Interaction and eye-tracking studies, &#39;Dwell Time&#39; is the time one has to gaze on a key on a screen to activate it.</description>
-    </item>
-    
-    <item>
-      <title>Navigating in VR using free-hand gestures and embodied controllers (ACM VRST 2023)</title>
-      <link>https://jainpuneet798.github.io/portfolio/vrst/</link>
-      <pubDate>Tue, 03 Oct 2023 19:56:17 +0530</pubDate>
-      
-      <guid>https://jainpuneet798.github.io/portfolio/vrst/</guid>
-      <description>This is a short paper published at the ACM Virtual Reality and Software Technology Conference 2023, held at Christchurch, New Zealand.
-Working on my PhD research, exploring how can technologies of XR (eXtended Reality) can be made accessible for people with sensorimotor disabilities, I am always aware that the hand-held controllers that are assumed as entry points of navigation in virtual spaces (for able-bodied folks) act as the hindering points for people with bodily disabilities to access VR/AR technologies.</description>
     </item>
     
     <item>
@@ -84,6 +83,16 @@ Animate Trailer</description>
       
       <guid>https://jainpuneet798.github.io/portfolio/disability-hackathon/</guid>
       <description>Motivated by the concept of criphackathon from disability-led activism, I along with my friends (from Indian Insitute of Science, Bangalore) conducted a disability hackathon at Indian Insitute of Technology, Chennai in October 2022.</description>
+    </item>
+    
+    <item>
+      <title>Navigating in VR using free-hand gestures and embodied controllers (ACM VRST 2023)</title>
+      <link>https://jainpuneet798.github.io/portfolio/vrst/</link>
+      <pubDate>Sat, 03 Dec 2022 19:56:17 +0530</pubDate>
+      
+      <guid>https://jainpuneet798.github.io/portfolio/vrst/</guid>
+      <description>This is a short paper published at the ACM Virtual Reality and Software Technology Conference 2023, held at Christchurch, New Zealand.
+Working on my PhD research, exploring how can technologies of XR (eXtended Reality) can be made accessible for people with sensorimotor disabilities, I am always aware that the hand-held controllers that are assumed as entry points of navigation in virtual spaces (for able-bodied folks) act as the hindering points for people with bodily disabilities to access VR/AR technologies.</description>
     </item>
     
     <item>
@@ -111,16 +120,8 @@ Animate Trailer</description>
       <pubDate>Mon, 03 Aug 2020 19:56:17 +0530</pubDate>
       
       <guid>https://jainpuneet798.github.io/portfolio/futurefoundations/</guid>
-      <description>&amp;quot;If you touch a single banana with your two hands, you feel one banana, not two. Thus, the images of the two eyes must be “fused” somewhere in the brain to give rise to a unitary item of perception, or percept. But we can ask the questions, What if the eyes look at completely dissimilar things? Would we perceive a blend?&amp;quot; - VILAYANUR S. RAMACHANDRAN and DIANE ROGERS-RAMACHANDRAN (When the Two Eyes Clash, 2007).</description>
-    </item>
-    
-    <item>
-      <title>Adaptive Eye-Gaze Controlled Virtual Keyboard for students with sensorimotor disabilities</title>
-      <link>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</link>
-      <pubDate>Tue, 05 Nov 2019 19:41:01 +0530</pubDate>
-      
-      <guid>https://jainpuneet798.github.io/portfolio/adaptivevirtualkeyboard/</guid>
-      <description>The common input modalities used by people for interacting with a computer are limited to a mouse or a physical keyboard - mostly operated using hands. However, these devices seem futile when the users are motor-impaired or have constrained body movements. The following project is a virtual keyboard that is operated through eye-gaze rather than hands. The keyboard has a modified QWERTY layout and is integrated with a customized machine learning algorithm to dynamically adapt dwell time of the keys.</description>
+      <description>This installation by NOTAAT (a collective by Puneet Jain and Kaldi Moss) exhibited as a part of the series &amp;lsquo;Future Foundations&amp;rsquo; at Walkin Studios, Bangalore, India is an attempt to create a dialogue between people and their visual perception.
+&amp;quot;If you touch a single banana with your two hands, you feel one banana, not two. Thus, the images of the two eyes must be “fused” somewhere in the brain to give rise to a unitary item of perception, or percept.</description>
     </item>
     
     <item>
